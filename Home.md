@@ -5,4 +5,4 @@ Welcome to the FaceDiary wiki!
 [FaceDiary Live Link](https://github.com/mrizwan83/FaceDiary/wiki)
 
 * [MVP List](https://github.com/mrizwan83/FaceDiary/wiki/mvp-list)
-* [Schema]()
+* [Schema](https://github.com/mrizwan83/FaceDiary/wiki/Schema)
