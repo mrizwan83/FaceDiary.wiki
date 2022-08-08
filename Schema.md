@@ -12,4 +12,6 @@
 | birthday        | date      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
+* indexed on email, unique: true
+* indexed on session_token, unique: true
+* a user has many likes and friends but only has one profile
