@@ -15,3 +15,5 @@
 * indexed on email, unique: true
 * indexed on session_token, unique: true
 * a user has many likes and friends but only has one profile
+
+##
