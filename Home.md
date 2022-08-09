@@ -6,3 +6,4 @@ Welcome to the FaceDiary wiki!
 
 * [MVP List](https://github.com/mrizwan83/FaceDiary/wiki/mvp-list)
 * [Schema](https://github.com/mrizwan83/FaceDiary/wiki/Schema)
+* [Sample State](https://github.com/mrizwan83/FaceDiary/wiki/sample-state)
