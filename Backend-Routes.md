@@ -1,0 +1,26 @@
+Users 
+* `POST /api/users` create new user
+* `GET /api/users` get all users
+* `GET /api/users/:id` show page for user
+* `PATCH /api/users/:id` update user
+* `DELETE .api.users/:id` delete user
+
+Session
+* `POST /api/session` to login user and create session
+* `DELETE /api/session` to logout user and delete session
+
+Profiles
+* `POST /api/profiles` create a profile for user
+* `GET /api/profiles/:id` get specific profile
+* `PATCH /api/profiles/:id` update profile
+
+POSTS
+* `POST /api/posts` create a post
+* `GET /api/posts/:id` get a post
+* `GET /api/posts` get all posts
+* `PATCH /api/posts/:id` update a post
+* `DELETE /api/post/:id` delete a post
+
+FRIENDS
+* `POST /api/friends` create a friend request
+* `DELETE /api/friends/:id` delete a friend request/friend
