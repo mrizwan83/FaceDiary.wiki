@@ -8,3 +8,4 @@ Welcome to the FaceDiary wiki!
 * [Schema](https://github.com/mrizwan83/FaceDiary/wiki/Schema)
 * [Sample State](https://github.com/mrizwan83/FaceDiary/wiki/sample-state)
 * [Frontend Routes and Components](https://github.com/mrizwan83/FaceDiary/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/mrizwan83/FaceDiary/wiki/Backend-Routes)
