@@ -9,10 +9,12 @@ Session
 * `POST /api/session` to login user and create session
 * `DELETE /api/session` to logout user and delete session
 
-Profiles
-* `POST /api/profiles` create a profile for user
-* `GET /api/profiles/:id` get specific profile
-* `PATCH /api/profiles/:id` update profile
+Comments
+* `POST /api/comments` create a comment 
+* `GET /api/comments/:id` get specific comment
+* `PATCH /api/comments/:id` update a comment
+* `GET /api/comments` get all comments
+* `DELETE /api/comments/:id` delete a comment
 
 POSTS
 * `POST /api/posts` create a post
