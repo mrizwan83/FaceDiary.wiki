@@ -5,8 +5,8 @@
       1: {
         id: 1,
         email: "rizwanm76@yahoo.com",
-        first_name: "Mohammad",
-        last_name: "Rizwan",
+        firstName: "Mohammad",
+        lastName: "Rizwan",
         birthday: 1993-11-23,
         gender: "male",
         bio: "software engineer"
@@ -14,8 +14,8 @@
       2: {
         id: 2,
         email: "testing.com",
-        first_name: "Demo",
-        last_name: "demouser",
+        firstName: "Demo",
+        lastName: "demouser",
         birthday: 1995-01-11,
         gender: "female",
         bio: "i am a demo user"
@@ -49,7 +49,21 @@
         wallId: 2,
         content: "This is the first post by Mohammad on demo user's wall."
       }
-    }
+    },
+    comments: {
+         1: {
+            id: 1,
+            authorId: 1,
+            postId: 1,
+            body: "First comment on first post by Mohammad"
+          },
+          2: {
+            id: 2,
+            authorId: 2,
+            postId: 2,
+            body: "First comment by demo user on first post by Mohammad"
+          }
+    },
   }
   ui: {
     loading: false,
