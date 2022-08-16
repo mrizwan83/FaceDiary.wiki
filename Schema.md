@@ -7,8 +7,10 @@
 | email           | string    | not null, unique, indexed |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, unique, indexed |
-| name            | string    | not null                  |
+| first_name      | string    | not null                  |
+| last_name       | string    | not null                  |
 | gender          | string    | not null                  |
+| bio             | string    | not null                  |
 | birthday        | date      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -16,16 +18,7 @@
 * indexed on session_token, unique: true
 * a user has many likes and friends but only has one profile
 
-## `profiles`
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | integer   | not null,  indexed        |
-| bio         | text      | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-* indexed on user_id
-* user can only have one profile, belongs to user
+
 
 ## `friends`
 | column name      | data type | details                        |
