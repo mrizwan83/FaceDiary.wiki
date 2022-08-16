@@ -3,7 +3,7 @@ Users
 * `GET /api/users` get all users
 * `GET /api/users/:id` show page for user
 * `PATCH /api/users/:id` update user
-* `DELETE .api.users/:id` delete user
+* `DELETE /api/users/:id` delete user
 
 Session
 * `POST /api/session` to login user and create session
