@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -16,7 +16,7 @@
 * indexed on session_token, unique: true
 * a user has many likes and friends but only has one profile
 
-## profiles 
+## `profiles`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -27,7 +27,7 @@
 * indexed on user_id
 * user can only have one profile, belongs to user
 
-## friends 
+## `friends`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
@@ -41,7 +41,7 @@
 * accepted_request will keep track of accepted friend requests
 * users can have multiple friends
 
-## posts
+## `posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
