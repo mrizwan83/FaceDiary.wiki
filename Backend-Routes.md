@@ -1,3 +1,8 @@
+# Backend Routes
+## HTML
+* `GET /` StaticPagesController#root
+
+## API Endpoints
 Users 
 * `POST /api/users` create new user
 * `GET /api/users` get all users
