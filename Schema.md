@@ -14,9 +14,9 @@
 | `birthday`       | date      | not null                  |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
-* `indexed on email, unique: true`
-* `indexed on session_token, unique: true`
-* `a user has many likes and friends but only has one profile`
+* indexed on `email, unique: true`
+* indexed on `session_token, unique: true`
+* a user will have one profile, but will be able to make posts and comments
 
 
 
@@ -29,10 +29,10 @@
 | `accepted_request` | boolean   | not null, default false        |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
-* `requester_id (the user requesting friend request) will be indexed and serve as a foreign key`
-* `requestee_id (the friend the user wants to 'friend') will be indexed and serve as a foreign key`
-* `accepted_request will keep track of accepted friend requests`
-* `users can have multiple friends`
+* indexed on `requester_id`
+* indexed om `requestee_id`
+* `accepted_request` will keep track of accepted friend requests
+* users `has_many :friends`
 
 ## `posts`
 | column name   | data type | details                        |
@@ -43,8 +43,10 @@
 | `body`        | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `author_id and wall_id will be indexed`
-* `users can make multiple posts`
+* indexed on `author_id`
+* indexed on `wall_id`
+* a user `has_many :posts`
+* posts `belongs_to :user`
 
 ##
 ## `comments`
@@ -56,6 +58,8 @@
 | `body`        | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `author_id and post_id will be indexed`
-* `users can make multiple comments`
-* `comments belong to post`
+* indexed on `author_id`
+* indexed on `post_id`
+* a user `has_many :comments`
+* comments `belongs_to :post`
+* comments `belongs_to :user`
