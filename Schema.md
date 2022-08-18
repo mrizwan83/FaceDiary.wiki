@@ -30,7 +30,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * indexed on `requester_id`
-* indexed om `requestee_id`
+* indexed on `requestee_id`
 * `accepted_request` will keep track of accepted friend requests
 * users `has_many :friends`
 
