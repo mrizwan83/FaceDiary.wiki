@@ -2,7 +2,7 @@ Welcome to the FaceDiary wiki!
 
 # FaceDiary Design Docs
 
-[FaceDiary Live Link](https://github.com/mrizwan83/FaceDiary/wiki)
+[FaceDiary Live Link](https://facediary.herokuapp.com)
 
 * [MVP List](https://github.com/mrizwan83/FaceDiary/wiki/mvp-list)
 * [Schema](https://github.com/mrizwan83/FaceDiary/wiki/Schema)
