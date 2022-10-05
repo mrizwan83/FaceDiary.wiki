@@ -46,7 +46,6 @@
 * a user `has_many :posts`
 * posts `belongs_to :user`
 
-##
 ## `comments`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -61,3 +60,17 @@
 * a user `has_many :comments`
 * comments `belongs_to :post`
 * comments `belongs_to :user`
+
+## `likes`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `liker_id`    | integer   | not null, foreign key, indexed |
+| `post_id`     | integer   | not null, foreign key, indexed |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* indexed on `liker_id`
+* indexed on `post_id`
+* a user `has_many :likes`
+* likes `belongs_to :post`
+* likes `belongs_to :user`
