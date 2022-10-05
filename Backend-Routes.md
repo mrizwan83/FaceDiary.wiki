@@ -21,13 +21,21 @@ Comments
 * `GET /api/comments` get all comments
 * `DELETE /api/comments/:id` delete a comment
 
-POSTS
+Posts
 * `POST /api/posts` create a post
 * `GET /api/posts/:id` get a post
 * `GET /api/posts` get all posts
 * `PATCH /api/posts/:id` update a post
 * `DELETE /api/post/:id` delete a post
 
-FRIENDS
+Friends
 * `POST /api/friends` create a friend request
+* `GET /api/friends/:id` get a friend
+* `GET /api/friends` get all friends
+* `PATCH /api/friends/:id` update a friend
 * `DELETE /api/friends/:id` delete a friend request/friend
+
+Likes
+* `POST /api/likes` create a like 
+* `GET /api/likes` get all likes
+* `DELETE /api/likes/:id` delete a like
