@@ -39,12 +39,10 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `author_id`   | integer   | not null, foreign key, indexed |
-| `wall_id`     | integer   | not null, foreign key, indexed |
 | `body`        | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * indexed on `author_id`
-* indexed on `wall_id`
 * a user `has_many :posts`
 * posts `belongs_to :user`
 
